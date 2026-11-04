@@ -1,0 +1,29 @@
+.green
+{
+    color:green;
+}
+
+.purple
+{
+    color:purple;
+}
+
+.paragraph
+{
+    background-color:darkcyan;
+    color:black;
+}
+
+.button
+{
+    background-color: blue;
+    color: white;
+}
+
+ a
+{
+    color:darkturquoise;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
