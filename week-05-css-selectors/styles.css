@@ -1,0 +1,71 @@
+/* marging set 0 by universal selector because there is no margin in ordered list */
+*
+{
+    margin:0;
+}
+/* font size for h1 is 2.5 times default size */
+h1
+{
+    font-size: 2.5em;
+}
+/* I assigned Times new roman font family to h1, h2, h3*/
+h3
+{
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    font-style:Bold;
+}
+
+/* color classes are created for listed items */
+.crimson
+{
+    color: crimson;
+}
+
+.yellowish
+{
+    color:#FFCB05;
+}
+
+.green
+{
+    color:green;
+}
+
+.burnt_orange
+{
+    color:orangered;
+}
+
+/*These are yes and no ids that color and background colors are set */
+#Yes
+{
+    color:beige;
+    background-color: green;
+}
+
+#No
+{
+    color: beige;
+    background-color: red;
+}
+
+/* this is for hover over the button(yes and no ids) */
+#Yes:hover, #No:hover
+{
+    background: #79A5D3;
+    color:white;
+}
+
+#Yes:active, #No:active
+{
+    background-color: #1c5980;
+    color:white;
+    transform: translateY(1px);
+}
+
+/*Top id is for leaving bottom margin on the ordered list */
+#top
+{
+    margin-bottom: 20px;
+}
