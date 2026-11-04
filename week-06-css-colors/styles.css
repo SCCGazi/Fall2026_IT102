@@ -1,3 +1,4 @@
+/* These are classes to assign colors to elements */
 .green
 {
     color:green;
@@ -7,19 +8,20 @@
 {
     color:purple;
 }
-
+/* this class has a color and background color for paragraphs.  */
 .paragraph
 {
     background-color:darkcyan;
     color:black;
 }
-
+/* specifications for buttons */
 .button
 {
     background-color: blue;
     color: white;
 }
 
+/* anchor specifications are listed here. */
  a
 {
     color:darkturquoise;
