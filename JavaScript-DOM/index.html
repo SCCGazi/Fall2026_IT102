@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM application</title>
+    <!--Linked to the css file below-->
+    <link href="styles.css" type="text/css" rel="stylesheet">
+    <!-- Links the Java script to html file-->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    
+    <!--This is header of the page-->
+    <h1 class="header">Student Information</h1>
+    <h3>First Name</h3>
+    <input type="text" name="name" minlength="2" maxlength="60" id="firstName">
+    <br />
+    <h3>Last Name</h3>
+    <input type="text" name="last name" minlength="2" maxlength="60" id="lastName">
+    <br />
+    <h3>Favorite Programming Language</h3>
+    <input type="text" name="last name" minlength="2" maxlength="60" id="favorite">
+    <br />
+    <!--Button is located here and an id was assigned them-->
+    <button type="button" id="submit">Submit</button>
+    <!--inner html place some texts here-->
+    <p class="header" id="outputHeader"></p>
+    <!--I used two paragraph here. First one is for title and second is submitted info-->
+    <!--The two paragraphs are at same line, so i used inline property-->
+    <p class="bold" style="display: inline;" id="placeholder1"></p>
+    <p style="display: inline;" id="outputName"></p>
+    <br>
+    <p class="bold" style="display: inline;" id="placeholder2"></p>
+    <p style="display: inline;" id="outputLastName"></p>
+    <br>
+    <p class="bold" style="display: inline;" id="placeholder3"></p>
+    <p style="display: inline;" id="outputFavorite"></p>
+    
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+h3
+{
+    font-size:small;
+    font-style:Bold;
+    margin-bottom: 5px;
+}
+
+
+input
+{
+    padding: 10px 10px;
+    width: 40%;
+}
+
+/*This function set properties of the button*/
+/*I choce similar color for the button and left 20px empty space at top of the button*/
+/*Button has radius on the corner, so set it to 8px*/
+/*There are pedding inside the button 10px top and 20px on left*/
+button 
+{
+    color:white;
+    background-color: #1c5980;
+    margin-top: 20px;
+    border-radius: 8px;  
+    padding: 10px 20px;  
+    border: none;        
+}
+
+
+#submit:hover
+{
+    background: #79A5D3;
+    color:white;
+}
+
+
+#submit:active
+{
+    background-color: #000000;
+    color:white;
+    transform: translateY(1px);
+}
+
+/*Set height of the header of the output*/
+.header
+{
+    font-size:xx-large;
+    font-family:'Courier New', Courier, monospace;
+    font-style:normal;
+    color: #1c5980;
+}
+
+
+.bold
+{
+    font-size:normal;
+    font-style:italic bold;
+    font-family:sans-serif;
+    color: #07578a;
+}
+
+
